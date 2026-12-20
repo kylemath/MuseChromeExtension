@@ -1,0 +1,11 @@
+{
+  "id": "MuseChromeExtension",
+  "title": "Muse S Athena — Brain & Computer-Use Sync Chrome Extension",
+  "oneLiner": "Manifest V3 Chrome Extension that synchronizes Muse S Athena EEG, fNIRS (HbO2/HHb/HbT), PPG heart rate/HRV, and IMU telemetry with computer-use events and screenshots.",
+  "demoUrl": "https://github.com/kylemath/MuseChromeExtension",
+  "screenshot": "https://raw.githubusercontent.com/kylemath/MuseChromeExtension/main/screenshot.png",
+  "kind": "project",
+  "categories": ["neuroscience", "eeg", "fnirs", "chrome-extension", "muse", "web-bluetooth"],
+  "tags": ["neuroscience", "eeg", "fnirs", "chrome-extension", "muse", "web-bluetooth"],
+  "status": "published"
+}
